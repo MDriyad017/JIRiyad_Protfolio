@@ -101,10 +101,10 @@ const PROJECTS: Project[] = [
 ];
 
 const SKILLS: Skill[] = [
-  { name: ".NET Core / C#", level: 90, icon: <Server className="w-5 h-5" /> },
+  { name: ".NET Core, C#", level: 90, icon: <Server className="w-5 h-5" /> },
   { name: "ASP.NET Web API", level: 95, icon: <Globe className="w-5 h-5" /> },
-  { name: "MSSQL / EF Core", level: 85, icon: <Database className="w-5 h-5" /> },
-  { name: "AngularJS", level: 88, icon: <Code2 className="w-5 h-5" /> },
+  { name: "MSSQL, EF Core", level: 85, icon: <Database className="w-5 h-5" /> },
+  { name: "Angular JS", level: 88, icon: <Code2 className="w-5 h-5" /> },
   { name: "JavaScript", level: 92, icon: <Code2 className="w-5 h-5" /> },
   { name: "AJAX", level: 90, icon: <Terminal className="w-5 h-5" /> },
   { name: "jQuery", level: 85, icon: <Terminal className="w-5 h-5" /> },
@@ -281,9 +281,9 @@ export default function App() {
               </h4>
               
               <div className="font-mono text-cyan-400/80 text-sm flex items-center mb-10">
-                &gt; Full Stack Engineer: 
+                &gt; Full Stack Developer: 
                 <span className="ml-2 border-r-2 border-cyan-400 animate-pulse pr-1 uppercase tracking-wider">
-                  <TypingAnimation texts={["ASP.NET CORE EXPERT", "API ARCHITECT", "WEB API EXPERT", "ANGULARJS", "JAVASCRIPT", "AJAX", "JQUERY"]} />
+                  <TypingAnimation texts={["ASP.NET EXPERT", "WEB API EXPERT", "ANGULAR JS", "JAVASCRIPT", "AJAX", "JQUERY"]} />
                 </span>
               </div>
 
@@ -493,7 +493,9 @@ export default function App() {
                         </div>
                         <div>
                           <p className="text-[10px] font-black tracking-widest text-slate-500 uppercase mb-1">Email Address</p>
-                          <a href="mailto:jahidulislamriyad934515@gmail.com" className="text-xl font-mono text-white hover:text-cyan-400 transition-colors">jahidulislamriyad934515@gmail.com</a>
+                          <a href="mailto:jahidulislamriyad934515@gmail.com" className="text-xl font-mono text-white hover:text-cyan-400 transition-colors break-all md:break-normal">
+                            jahidulislamriyad934515@gmail.com
+                          </a>
                         </div>
                       </div>
                     </div>
